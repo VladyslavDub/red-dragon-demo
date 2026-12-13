@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Red Dragon Tattoo – tetovací studio Praha a Jičín</title>
+  <meta name="description" content="Red Dragon Tattoo: tetovací studio v Praze (Nusle) a v Jičíně. Japonský styl, malá i velká tetování, konzultace a objednání online.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="demo-bar">
+    <span data-i18n="demo_bar">Ukázkový návrh webu pro Red Dragon Tattoo. Texty, ceny a fotky jsou orientační.</span>
+  </div>
+
+  <header class="header" id="top">
+    <a class="logo" href="#top">Red Dragon<span> Tattoo</span></a>
+    <nav class="nav" id="nav">
+      <a href="#styly" data-i18n="nav_styles">Styly</a>
+      <a href="#prace" data-i18n="nav_work">Práce</a>
+      <a href="#postup" data-i18n="nav_process">Jak to probíhá</a>
+      <a href="#kontakt" data-i18n="nav_contact">Kontakt</a>
+    </nav>
+    <div class="header-right">
+      <div class="lang" role="group" aria-label="Language">
+        <button data-lang="cs" class="active">CZ</button>
+        <button data-lang="en">EN</button>
+      </div>
+      <a class="btn btn-small" href="#objednavka" data-i18n="cta_book_short">Domluvit se</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow" data-i18n="hero_eyebrow">Praha · Jičín</p>
+        <h1 data-i18n-html="hero_title">Na detailech<br><em>záleží.</em></h1>
+        <p class="lead" data-i18n="hero_lead">Tetovací studio ve dvou městech. Přijímáme na objednání, takže se každému věnujeme v klidu a bez spěchu. Konzultaci si domluvíte online za minutu.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#objednavka" data-i18n="cta_book">Domluvit konzultaci</a>
+          <a class="btn btn-ghost" href="#styly" data-i18n="cta_styles">Naše styly</a>
+        </div>
+        <ul class="badges">
+          <li><strong>10 000+</strong> <span data-i18n="badge_ig">sledujících na Instagramu</span></li>
+          <li><strong>2</strong> <span data-i18n="badge_studios">studia: Praha a Jičín</span></li>
+          <li><strong data-i18n="badge_appt_t">Na objednání</strong></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo">
+          <img src="images/hero.jpg" alt="Tetování rukávu v procesu" width="600" height="900" fetchpriority="high">
+        </div>
+        <span class="hero-tag">ink &amp; detail</span>
+      </div>
+    </section>
+
+    <!-- STYLES -->
+    <section class="section" id="styly">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="styles_eyebrow">Styly</p>
+        <h2 data-i18n="styles_title">Co pro vás uděláme</h2>
+        <p class="note" data-i18n="styles_note">Ukázkové popisy. Ceny stanovuje studio při konzultaci.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3 data-i18n="s1_title">Japonské tetování</h3>
+          <p data-i18n="s1_text">Draci, vlny, květy a velké kompozice s čistou linií a sytými barvami.</p>
+          <p class="price" data-i18n="price_consult">Cena dle konzultace</p>
+          <a href="#objednavka" class="link" data-style="jp" data-i18n="cta_book_short">Domluvit se</a>
+        </article>
+        <article class="card">
+          <h3 data-i18n="s2_title">Malá tetování</h3>
+          <p data-i18n="s2_text">Drobné motivy, písmo a symboly. Často hotovo za jeden sezení.</p>
+          <p class="price" data-i18n="price_consult">Cena dle konzultace</p>
+          <a href="#objednavka" class="link" data-style="small" data-i18n="cta_book_short">Domluvit se</a>
+        </article>
+        <article class="card">
+          <h3 data-i18n="s3_title">Rukávy a velké projekty</h3>
+          <p data-i18n="s3_text">Návrh na míru, více sezení a pečlivé plánování celého díla.</p>
+          <p class="price" data-i18n="price_consult">Cena dle konzultace</p>
+          <a href="#objednavka" class="link" data-style="big" data-i18n="cta_book_short">Domluvit se</a>
+        </article>
+        <article class="card">
+          <h3 data-i18n="s4_title">Úpravy a cover-up</h3>
+          <p data-i18n="s4_text">Oprava nebo překrytí staršího tetování. Poradíme, co jde a co ne.</p>
+          <p class="price" data-i18n="price_consult">Cena dle konzultace</p>
+          <a href="#objednavka" class="link" data-style="cover" data-i18n="cta_book_short">Domluvit se</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section" id="prace">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="work_eyebrow">Galerie</p>
+        <h2 data-i18n="work_title">Naše práce</h2>
+        <p class="note" data-i18n="work_note">Ukázkové fotky. Na web přijdou skutečné práce studia.</p>
+      </div>
+      <div class="gallery">
+        <img class="g-tall" src="images/g1.jpg" alt="Jemná linie při tetování" loading="lazy">
+        <img src="images/g2.jpg" alt="Tetování rukávu" loading="lazy">
+        <img src="images/g3.jpg" alt="Návrhy tetování na stole" loading="lazy">
+        <img class="g-tall" src="images/g4.jpg" alt="Studio při práci" loading="lazy">
+        <img src="images/g5.jpg" alt="Tatér při práci" loading="lazy">
+        <img src="images/g6.jpg" alt="Detail tetování" loading="lazy">
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section process" id="postup">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="proc_eyebrow">Jak to probíhá</p>
+        <h2 data-i18n="proc_title">Od nápadu k hotovému tetování</h2>
+      </div>
+      <ol class="steps">
+        <li><span>1</span><h3 data-i18n="p1_t">Konzultace</h3><p data-i18n="p1_p">Domluvíte si termín online a popíšete, co chcete. Žádné dohadování po zprávách.</p></li>
+        <li><span>2</span><h3 data-i18n="p2_t">Návrh</h3><p data-i18n="p2_p">Společně doladíme motiv, velikost a umístění, abyste věděli, co vás čeká.</p></li>
+        <li><span>3</span><h3 data-i18n="p3_t">Sezení</h3><p data-i18n="p3_p">Tetování v klidu a hygienicky. Na konci dostanete pokyny, jak se o ně starat.</p></li>
+        <li><span>4</span><h3 data-i18n="p4_t">Hojení</h3><p data-i18n="p4_p">Péče krok za krokem, aby tetování zůstalo ostré a barvy čisté.</p></li>
+      </ol>
+    </section>
+
+    <!-- BOOKING -->
+    <section class="section booking" id="objednavka">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="book_eyebrow">Objednávka</p>
+        <h2 data-i18n="book_title">Domluvte si konzultaci</h2>
+        <p class="note" data-i18n="book_note">Ukázka. V ostré verzi se žádost uloží do kalendáře studia a přijde vám potvrzení.</p>
+      </div>
+      <form class="form" id="bookForm" novalidate>
+        <label>
+          <span data-i18n="f_studio">Studio</span>
+          <select id="fStudio">
+            <option value="praha" data-i18n="studio_praha">Praha (Nusle)</option>
+            <option value="jicin" data-i18n="studio_jicin">Jičín</option>
+          </select>
+        </label>
+        <label>
+          <span data-i18n="f_style">Styl</span>
+          <select id="fStyle">
+            <option value="jp" data-i18n="s1_title">Japonské tetování</option>
+            <option value="small" data-i18n="s2_title">Malá tetování</option>
+            <option value="big" data-i18n="s3_title">Rukávy a velké projekty</option>
+            <option value="cover" data-i18n="s4_title">Úpravy a cover-up</option>
+            <option value="other" data-i18n="style_other">Jiné / nevím</option>
+          </select>
+        </label>
+        <label>
+          <span data-i18n="f_date">Datum konzultace</span>
+          <input type="date" id="fDate">
+        </label>
+        <div class="slots-wrap">
+          <span data-i18n="f_time">Čas</span>
+          <div class="slots" id="slots" role="radiogroup"></div>
+        </div>
+        <label>
+          <span data-i18n="f_idea">Co si představujete (nepovinné)</span>
+          <textarea id="fIdea" rows="3" data-i18n-ph="f_idea_ph" placeholder="Motiv, velikost, místo na těle"></textarea>
+        </label>
+        <label>
+          <span data-i18n="f_name">Jméno</span>
+          <input type="text" id="fName" autocomplete="name">
+        </label>
+        <label>
+          <span data-i18n="f_phone">Telefon</span>
+          <input type="tel" id="fPhone" autocomplete="tel" placeholder="+420">
+        </label>
+        <p class="error" id="formError" role="alert" hidden></p>
+        <button type="submit" class="btn" data-i18n="f_submit">Odeslat žádost</button>
+      </form>
+      <div class="success" id="success" hidden>
+        <h3 data-i18n="ok_title">Žádost odeslána (ukázka)</h3>
+        <p id="okSummary"></p>
+        <p class="note" data-i18n="ok_note">Tak by vypadalo potvrzení pro vašeho klienta.</p>
+        <button class="btn btn-ghost" id="okAgain" data-i18n="ok_again">Zkusit znovu</button>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="kontakt">
+      <div class="contact-grid">
+        <div>
+          <p class="eyebrow" data-i18n="c_eyebrow">Kontakt</p>
+          <h2 data-i18n="c_title">Najdete nás v Praze a Jičíně</h2>
+          <ul class="contact-list">
+            <li><strong data-i18n="c_addr">Praha</strong> Na Bučance 1065/7, Praha-Nusle</li>
+            <li><strong data-i18n="c_phone">Telefon</strong> <a href="tel:+420734225249">+420 734 225 249</a></li>
+            <li><strong>Email</strong> <a href="mailto:studio@reddragontattoo.cz">studio@reddragontattoo.cz</a></li>
+            <li><strong>Instagram</strong> <a href="https://www.instagram.com/zbynek.reddragontattoo" target="_blank" rel="noopener">@zbynek.reddragontattoo</a></li>
+          </ul>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Na+Bu%C4%8Dance+1065%2F7+Praha" target="_blank" rel="noopener" data-i18n="c_map">Otevřít v mapách</a>
+        </div>
+        <div class="contact-note">
+          <p class="eyebrow" data-i18n="c_note_eyebrow">Jen na objednání</p>
+          <p data-i18n="c_note">Klienty přijímáme výhradně po předchozí domluvě. Vyplňte krátký formulář výše a ozveme se vám s volným termínem.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© Red Dragon Tattoo · <span data-i18n="foot_demo">Ukázkový návrh webu</span></p>
+  </footer>
+
+  <!-- PACKAGE DRAWER (demo only) -->
+  <button class="pkg-toggle" id="pkgToggle" aria-expanded="false" aria-controls="pkg">
+    <span data-i18n="pkg_btn">Co je v balíčku</span>
+  </button>
+  <aside class="pkg" id="pkg" hidden>
+    <button class="pkg-close" id="pkgClose" aria-label="Close">×</button>
+    <h3 data-i18n="pkg_title">Co dostanete s vlastním webem</h3>
+    <ul>
+      <li data-i18n="pkg_1">Web v češtině a angličtině</li>
+      <li data-i18n="pkg_2">Online konzultace 24/7 s volnými termíny</li>
+      <li data-i18n="pkg_3">Galerie prací, styly a mapa</li>
+      <li data-i18n="pkg_4">Google profil: klienti vás najdou přes vyhledávání</li>
+      <li data-i18n="pkg_5">Funguje skvěle na mobilu</li>
+      <li data-i18n="pkg_6">Vlastní doména a hosting</li>
+      <li data-i18n="pkg_7">Úpravy textů a galerie na požádání</li>
+    </ul>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
